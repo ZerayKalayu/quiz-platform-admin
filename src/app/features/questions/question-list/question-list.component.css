@@ -1,0 +1,83 @@
+
+/* Page container */
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #f6f8fc;
+  min-height: 100vh;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Table wrapper for shadow & spacing */
+.table-wrapper {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+  overflow-x: auto;
+}
+
+/* Table styling */
+.question-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Header */
+.question-table thead {
+  background: linear-gradient(90deg, #4f46e5, #7c3aed);
+  color: white;
+}
+
+.question-table th {
+  text-align: left;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* Rows */
+.question-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  font-size: 14px;
+}
+
+/* Hover effect */
+.question-table tbody tr:hover {
+  background-color: #f0f4ff;
+  transition: 0.2s;
+}
+
+/* Question column */
+.question-text {
+  max-width: 400px;
+}
+
+/* Badges */
+.badge {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+/* Category styling */
+.category {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+/* Difficulty styling */
+.difficulty {
+  background-color: #fef3c7;
+  color: #92400e;
+}

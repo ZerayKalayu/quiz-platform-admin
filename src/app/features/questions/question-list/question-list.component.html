@@ -1,0 +1,29 @@
+<div class="container">
+  <h2 class="title">Question List</h2>
+
+  <div class="table-wrapper">
+    <table class="question-table">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Question</th>
+          <th>Category</th>
+          <th>Difficulty</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let q of questions">
+          <td>{{ q.id }}</td>
+          <td class="question-text">{{ q.questionTitle }}</td>
+          <td>
+            <span class="badge category">{{ q.category }}</span>
+          </td>
+          <td>
+            <span class="badge difficulty">{{ q.difficultylevel }}</span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
