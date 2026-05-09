@@ -1,0 +1,20 @@
+<h2>Add Question</h2>
+
+<form (ngSubmit)="submit()">
+
+  <input [(ngModel)]="question.questionTitle" name="questionTitle" placeholder="Question Title" required />
+
+  <input [(ngModel)]="question.option1" name="option1" placeholder="Option 1" required />
+  <input [(ngModel)]="question.option2" name="option2" placeholder="Option 2" required />
+  <input [(ngModel)]="question.option3" name="option3" placeholder="Option 3" required />
+  <input [(ngModel)]="question.option4" name="option4" placeholder="Option 4" required />
+
+  <input [(ngModel)]="question.rightAnswer" name="rightAnswer" placeholder="Correct Answer" required />
+
+  <input [(ngModel)]="question.difficultylevel" name="difficultylevel" placeholder="Difficulty (Easy/Medium/Hard)" />
+
+  <input [(ngModel)]="question.category" name="category" placeholder="Category (Java/Spring/etc)" />
+
+  <button type="submit">Add Question</button>
+
+</form>

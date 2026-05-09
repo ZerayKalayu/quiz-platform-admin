@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "question-ui": {
+    "quiz-platform-admin": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -65,10 +65,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "question-ui:build:production"
+              "buildTarget": "quiz-platform-admin:build:production"
             },
             "development": {
-              "buildTarget": "question-ui:build:development"
+              "buildTarget": "quiz-platform-admin:build:development"
             }
           },
           "defaultConfiguration": "development"

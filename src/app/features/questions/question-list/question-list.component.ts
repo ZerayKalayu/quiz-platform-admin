@@ -1,7 +1,7 @@
 import { Component, OnInit, inject, ChangeDetectorRef } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { QuestionService } from '../question.service';
-import { Question } from '../question.model';
+import { QuestionService } from '../../../services/question.service';
+import { Question } from '../../../models/question.model';
 
 @Component({
   selector: 'app-question-list',
